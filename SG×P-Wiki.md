@@ -1,6 +1,6 @@
-# Sampled Dataset
+# Sample Dataset
 
-The sampled dataset contains a subset of our full dataset, aimed at providing you with a manageable set of data for experimentation, testing, and exploration. Here are the key details about the sample dataset:
+The sample dataset contains a subset of our full dataset, aimed at providing you with a manageable set of data for experimentation, testing, and exploration. Here are the key details about the sample dataset:
 
 - **Number of RGB Images:** 1000
 - **Number of 3D False Color Images:** 1000
